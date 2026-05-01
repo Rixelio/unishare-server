@@ -1,0 +1,7 @@
+.env
+/node_modules
+node_modules
+/public
+public
+constants.js
+# config/*firebase-adminsdk*.json
